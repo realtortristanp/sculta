@@ -1,0 +1,17 @@
+{
+  "kit": "1.0",
+  "set_up": "2026-12-16",
+  "types": [
+    "automation"
+  ],
+  "skills": [],
+  "tools_ok": {
+    "superpowers": "user plugins: superpowers@claude-plugins-official",
+    "mattpocock-skills": "user skills: to-spec"
+  },
+  "tools_missing": [],
+  "connections_needed": [
+    "GitHub",
+    "Supabase"
+  ]
+}
